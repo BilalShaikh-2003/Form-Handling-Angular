@@ -1,0 +1,6 @@
+.ng-invalid{
+    background-color: yellowgreen;
+}
+.ngvalid{
+    background-color: brown;
+}
